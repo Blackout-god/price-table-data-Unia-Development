@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ns2:datasets xmlns:ns2="urn:otwarte-dane:harvester:1.13">
   <dataset status="published">
-    <extIdent>ec9d6604-436b-4206-9d82-341179ab164a</extIdent>
+    <extIdent>b6e75fae-ddfa-4cb8-b836-8e352b86aa01</extIdent>
     <title>
-      <polish>Ceny ofertowe mieszkań dewelopera Unia Development 2026-12-11</polish>
-      <english>Offer prices Unia Sp. z o.o. 2026-12-11</english>
+      <polish>Ceny ofertowe mieszkań dewelopera Unia Development 2026-12-12</polish>
+      <english>Offer prices Unia Sp. z o.o. 2026-12-12</english>
     </title>
     <description>
-      <polish>Dane o cenach mieszkań Unia Sp. z o.o. na dzień 2026-12-11</polish>
-      <english>Real estate prices data Unia Sp. z o.o. for 2026-12-11</english>
+      <polish>Dane o cenach mieszkań Unia Sp. z o.o. na dzień 2026-12-12</polish>
+      <english>Real estate prices data Unia Sp. z o.o. for 2026-12-12</english>
     </description>
     <updateFrequency>daily</updateFrequency>
     <categories>ECON</categories>
     <resource>
-      <extIdent>resource-csv-2026-12-11</extIdent>
+      <extIdent>resource-csv-2026-12-12</extIdent>
       <url>https://raw.githubusercontent.com/Blackout-god/price-table-data-Unia-Development/main/ceny_inwestycje.csv</url>
       <title>
         <polish>Ceny mieszkań CSV</polish>
@@ -24,7 +24,7 @@
         <english>Prices table</english>
       </description>
       <availability>local</availability>
-      <dataDate>2026-12-11</dataDate>
+      <dataDate>2026-12-12</dataDate>
       <specialSigns>
          <specialSign>X</specialSign>
       </specialSigns>
